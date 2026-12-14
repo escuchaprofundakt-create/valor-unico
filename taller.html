@@ -159,6 +159,17 @@
     .datos .num{font-size:46px}
     .parada.hoy{grid-column:1/-1}
   }
+  .hero-img{width:100%;max-width:520px;margin:0 auto;border-radius:22px}
+  .logros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .logros article{border:1.5px solid var(--petroleo);border-radius:14px;padding:22px;background:#fff}
+  .logros .k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teja);margin-bottom:8px}
+  .logros h3{font-size:28px;line-height:1.05}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .duo article{background:#fff;border-radius:14px;padding:24px}
+  .duo h3{font-size:34px;line-height:1}
+  .duo .rol{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--oxido);margin:8px 0 10px}
+  .linea{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-top:24px}
+  @media (max-width:860px){.logros,.duo{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -166,7 +177,6 @@
 
 <header class="nav">
   <a class="brand" href="#contenido" aria-label="Taller Valor Único · Escuela 1 de Infinitos">
-    <img class="ele" src="assets/elefante.svg" alt="" aria-hidden="true">
     <span><b>Valor Único</b><small>Escuela 1 de Infinitos</small></span>
   </a>
   <a class="nav-btn" href="#reserva">Reserva · 10 €</a>
@@ -174,13 +184,13 @@
 
 <main id="contenido">
 
-<!-- 1. HERO -->
+<!-- HERO -->
 <section class="hero">
-  <div class="wrap grid">
+  <div class="wrap grid" style="grid-template-columns:1fr">
     <div>
       <span class="label">Taller online · Para terapeutas, coaches y profesionales del bienestar</span>
       <h1><span class="big">Tu promesa,</span><em>escuchada</em>.</h1>
-      <p class="lead">Pon orden a lo que sabes y conviértelo en un programa que honre tu unicidad. Dos horas para empezar a quitarte la lana.</p>
+      <p class="lead"><b>En 2 horas sales con tu promesa en una frase clara y el esquema de tu programa en etapas.</b> El primer paso para dejar de sonar como las demás y empezar a ofrecer algo con tu sello.</p>
       <div class="facts" aria-label="Datos del taller">
         <span class="hot">Sábado 19 de diciembre</span><span>10:00–12:00 (CET)</span><span>Zoom</span><span>10 €</span>
       </div>
@@ -189,105 +199,45 @@
         <small>Grupo reducido. Plazas limitadas.</small>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <img class="ele" src="assets/elefante.svg" alt="">
-      <span class="tag">Sin <em>lana</em>.</span>
-    </div>
+    <!--HERO-IMG-->
   </div>
 </section>
 
-<!-- 2. METÁFORA -->
-<section class="dark">
+<!-- METÁFORA -->
+<section class="dark" style="padding:72px 0">
   <div class="wrap">
     <div class="meta-box">
-      <p class="s">Imagina un <em>elefante</em> en medio de un rebaño de ovejas.</p>
-      <p>Se ha puesto un abrigo de lana. Agacha la cabeza para no sobresalir. Intenta balar, porque cree que <b>repetir lo que hacen las demás</b> es la manera de hacerse hueco.</p>
-      <p>Y funciona, a medias. Tiene su sitio, <b>pero no el que le corresponde</b>.</p>
-      <p>Así viven muchas terapeutas, coaches y formadoras: con la misma promesa, la misma bio y el mismo contenido que otras mil, sin ver que llevan dentro <b>una esencia que les puede dar un lugar único</b>.</p>
+      <p class="s">¿Eres un <em>elefante</em> disfrazado de oveja?</p>
+      <p>Sabes mucho, pero lo explicas con las palabras de tus formaciones, con la misma promesa y la misma bio que otras mil. Tienes tu sitio, <b>pero no el que te corresponde</b>.</p>
       <p class="s w">Este taller es el primer paso para <em>quitarte la lana</em>.</p>
     </div>
   </div>
 </section>
 
-<!-- 3. ESPEJO -->
-<section>
-  <div class="wrap espejo">
-    <div><span class="label">A lo mejor tú también lo has pensado</span></div>
-    <div>
-      <p class="bubble b1">«Sé mucho, pero todo está suelto.»</p>
-      <p class="bubble b2">«Me cuesta explicar lo que hago sin dar un rodeo.»</p>
-      <p class="bubble b3">«¿De verdad alguien elegiría y pagaría lo que ofrezco?»</p>
-      <p class="bubble b4">«Avanzo, pero no hacia lo que deseo.»</p>
-      <p style="font-size:21px;margin-top:8px">Si te reconoces aquí, este taller es para ti. <b>No te falta conocimiento: necesitas escuchar lo que ya sabes y darle forma.</b></p>
-    </div>
-  </div>
-</section>
-
-<div class="cinta-wrap" aria-hidden="true">
-  <div class="cinta">
-    <span>Tu historia</span><i>●</i><span>Tu promesa</span><i>●</i><span>Tu programa</span><i>●</i><span>Tu sello</span><i>●</i><span>Escucha</span><i>●</i><span>Sin lana</span><i>●</i>
-    <span>Tu historia</span><i>●</i><span>Tu promesa</span><i>●</i><span>Tu programa</span><i>●</i><span>Tu sello</span><i>●</i><span>Escucha</span><i>●</i><span>Sin lana</span><i>●</i>
-  </div>
-</div>
-
-<!-- 4. MOCHILA -->
-<section id="te-llevas">
+<!-- LOGROS -->
+<section id="te-llevas" style="padding:80px 0">
   <div class="wrap">
     <span class="label">En 2 horas, a tu mochila</span>
-    <h2><span class="big">Sales con tu mensaje</span>y tu programa <em>esbozados</em>.</h2>
-    <div class="mochila">
-      <article><div class="k">En tu mochila · 1</div><h3>Una frase clara que explique lo que haces</h3><p>Tu promesa: a quién acompañas, desde dónde y hacia dónde.</p></article>
-      <article><div class="k">En tu mochila · 2</div><h3>Un esquema de tu programa en etapas</h3><p>Los 3 hitos que atraviesa tu cliente y las herramientas que ya tienes para cada uno.</p></article>
-      <article><div class="k">En tu mochila · 3</div><h3>Feedback en directo</h3><p>Para saber si tu mensaje se entiende, escuchada por el grupo y por mí.</p></article>
-    </div>
-    <div class="promesa">
-      <p class="k">Así suena una promesa sin lana</p>
-      <p class="tpl">Plantilla: Acompaño a (a quién) a pasar de (dónde está hoy) a (el cambio que logra) a través de (tu forma única).</p>
-      <p class="real">«Acompaño a terapeutas con servicios dispersos a diseñar su primer programa de transformación y acompañamiento.»</p>
+    <div class="logros">
+      <article><div class="k">1</div><h3>Tu promesa en una frase</h3><p>A quién acompañas, desde dónde y hacia dónde.</p></article>
+      <article><div class="k">2</div><h3>Tu programa en etapas</h3><p>Los 3 hitos de tu cliente y las herramientas que ya tienes para cada uno.</p></article>
+      <article><div class="k">3</div><h3>Feedback en directo</h3><p>Para saber si tu mensaje se entiende.</p></article>
     </div>
   </div>
 </section>
 
-<!-- 5. EL VIAJE -->
-<section class="sky" id="programa">
+<!-- PRIMER PASO -->
+<section class="sky" id="programa" style="padding:80px 0">
   <div class="wrap">
     <span class="label" style="color:var(--teja)">Y después del taller</span>
-    <h2><span class="big">El taller es la parada cero</span>de un viaje de doce <em style="color:var(--teja)">semanas</em>.</h2>
-    <p style="max-width:720px;margin-top:20px;font-size:20px">El taller es la puerta de entrada a <b>Valor Único</b>, el programa de la <b>Escuela 1 de Infinitos</b>, que imparto junto a María Santamarta. En él conviertes lo que has vivido en un programa online o híbrido con tu sello.</p>
-    <div class="paradas">
-      <div class="parada hoy"><span class="n">Parada 0 · 19 dic</span><b>Escuchar tu promesa</b><span>Este taller</span></div>
-      <div class="parada"><span class="n">Parada 1 · Sem. 1–2</span><b>Recordar</b></div>
-      <div class="parada"><span class="n">Parada 2 · Sem. 3–4</span><b>Escuchar</b></div>
-      <div class="parada"><span class="n">Parada 3 · Sem. 5–7</span><b>Dar forma</b></div>
-      <div class="parada"><span class="n">Parada 4 · + 5 sem.</span><b>Abrir camino</b></div>
+    <h2><span class="big">El primer paso de Valor Único,</span>donde te esperamos <em style="color:var(--teja)">Kate y María</em>.</h2>
+    <div class="duo">
+      <article><h3>Kate Hoyos</h3><div class="rol">Imparte este taller · Escucha Profunda</div><p>Formadora de más de 600 personas. Te ayuda a encontrar tu valor único, convertirlo en programa y venderlo sin forzar.</p></article>
+      <article><h3>María Santamarta</h3><div class="rol">Te acompaña en Valor Único · Sintropía</div><p>Mentalidad, estrategia e IA aplicada, para que tu programa salga al mundo.</p></article>
     </div>
-    <div class="datos">
-      <div><div class="num">12</div><div class="txt">semanas desde el 19 de enero de 2027: 7 de programa y 5 para salir al mercado acompañada</div></div>
-      <div><div class="num">16</div><div class="txt">mentorías en directo: martes y jueves, 18–20 h (España), grabadas</div></div>
-      <div><div class="num">697 €</div><div class="txt">edición fundadora (660 € por transferencia). Próximas ediciones: 1.297 €</div></div>
-      <div><div class="num">−10 €</div><div class="txt">si vienes al taller y después entras, te descuento lo que pagaste</div></div>
-    </div>
-    <div class="puente">
-      <p>No tienes que decidir nada ahora. Ven al taller, escucha tu promesa y, si quieres seguir, lo hablamos.</p>
-      <a class="cta line" href="https://wa.me/34633301867?text=Hola%20Kate%2C%20quiero%20hablar%20contigo%20sobre%20Valor%20%C3%9Anico" target="_blank" rel="noopener">Quiero saber más de Valor Único</a>
-    </div>
+    <p class="linea">Valor Único · 12 semanas desde el 19 de enero de 2027 · Escuela 1 de Infinitos · Si vienes al taller, te descuento los 10 €</p>
   </div>
 </section>
-
-<!-- 6. QUIÉN -->
-<section id="kate">
-  <div class="wrap kate">
-    <img src="assets/kate-retrato.webp" alt="Retrato de Kate Hoyos" width="800" height="1200" loading="lazy">
-    <div>
-      <span class="label">Quién lo imparte</span>
-      <h2>Kate Hoyos</h2>
-      <div class="rol">Escucha Profunda · Cofundadora de la Escuela 1 de Infinitos</div>
-      <p>Durante años diseñé programas formativos: primero como docente universitaria y después en empresas, como formadora, donde acompañé a más de 600 personas. Sé cómo se ordena un camino para que otras personas puedan seguirlo.</p>
-      <p>Hoy pongo esa experiencia al servicio de terapeutas, coaches y profesionales del bienestar que quieren convertir lo que saben en un programa propio. Soy también profesora de Kundalini Yoga, y creo desde la escucha: primero a ti, después a quien sirves.</p>
-    </div>
-  </div>
-</section>
-
 <!-- 7. RESERVA -->
 <section class="dark" id="reserva">
   <div class="wrap">
@@ -313,14 +263,12 @@
   </div>
 </section>
 
-<!-- 8. PREGUNTAS -->
-<section id="preguntas">
+<!-- PREGUNTAS -->
+<section id="preguntas" style="padding:72px 0">
   <div class="wrap narrow">
-    <h2 style="margin-bottom:24px">Lo que te estás preguntando</h2>
-    <details><summary><span>«¿Necesito tener ya un programa?»</span><span class="mas">+</span></summary><p>No. Sirve igual para crearlo desde cero o para rediseñar el que ya tienes.</p></details>
-    <details><summary><span>«¿Es un taller de marketing?»</span><span class="mas">+</span></summary><p>No. Trabajamos la claridad de lo que ofreces y el orden de tu programa. Cuando eso está claro, comunicarlo es más sencillo.</p></details>
-    <details><summary><span>«¿Qué necesito para el taller?»</span><span class="mas">+</span></summary><p>Un ordenador mejor que el móvil, un lugar tranquilo, algo para escribir y el Cuaderno Valor Único (te lo envío al reservar).</p></details>
-    <details><summary><span>«¿Qué relación tiene con Valor Único?»</span><span class="mas">+</span></summary><p>El taller es el primer paso. Valor Único es el programa completo de la Escuela 1 de Infinitos, que imparto junto a María Santamarta: 12 semanas, desde el 19 de enero de 2027, para construir tu programa, probarlo con personas reales y salir al mercado acompañada. Si entras, te descuento los 10 € del taller.</p></details>
+    <h2 style="margin-bottom:20px;font-size:clamp(36px,4vw,52px)">Preguntas rápidas</h2>
+    <details><summary><span>«¿Necesito tener ya un programa?»</span><span class="mas">+</span></summary><p>No. Sirve para crearlo desde cero o para rediseñar el que ya tienes.</p></details>
+    <details><summary><span>«¿Qué necesito?»</span><span class="mas">+</span></summary><p>Un ordenador, un lugar tranquilo y el Cuaderno Valor Único (te lo envío al reservar).</p></details>
     <details><summary><span>«¿Y si al final no puedo asistir?»</span><span class="mas">+</span></summary><p>Escríbeme por WhatsApp y lo vemos.</p></details>
   </div>
 </section>
@@ -328,8 +276,7 @@
 <!-- 9. CIERRE -->
 <section class="sky cierre">
   <div class="in wrap">
-    <img class="ele" src="assets/elefante.svg" alt="" aria-hidden="true">
-    <p class="s">Hay mil coaches, pero solo tú has vivido tu historia. Empieza por escuchar tu <em>promesa</em>.</p>
+        <p class="s">Quítate la lana. Empieza por escuchar tu <em>promesa</em>.</p>
     <a class="cta" href="#reserva">Reserva tu plaza · 10 €</a>
   </div>
 </section>
